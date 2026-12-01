@@ -132,7 +132,7 @@ const GLEIS = '<div class="gleis" aria-hidden="true"></div>';
 /* Verzeichnis Museumsbahnen (Seite /museumsbahnen).
    Quelle: src/data/museumsbahnen.json – Export aus dem Dampfbahn-Register (claude.ai).
    Bewusst ohne fremde Bilder (Datenschutz): nur Text und Links. */
-const LAENDER = { AT: "Österreich", DE: "Deutschland", CH: "Schweiz", IT: "Italien", CZ: "Tschechien", PL: "Polen", SK: "Slowakei", HU: "Ungarn", SI: "Slowenien", International: "International" };
+const LAENDER = { AT: "Österreich", DE: "Deutschland", CH: "Schweiz", IT: "Italien", CZ: "Tschechien", PL: "Polen", SK: "Slowakei", HU: "Ungarn", SI: "Slowenien", US: "USA", International: "International" };
 const esc = (t) => String(t ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const datum = (d) => { const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(d ?? ""); return m ? `${m[3]}.${m[2]}.${m[1]}` : ""; };
 async function museumsbahnen() {
